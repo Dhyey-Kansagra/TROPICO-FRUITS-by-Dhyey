@@ -1,0 +1,349 @@
+.color {
+
+    background-color: #f7f7f7;
+    padding-bottom: 150px;
+}
+
+
+
+.my-hover:hover {
+
+    color: rgb(212, 1, 1);
+    /* text-decoration: underline; */
+    position: relative;
+    display: inline-block;
+}
+
+
+.my-hover::after {
+
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;  /* line ki position */
+    width: 0;
+    height: 2px;
+    background-color: var(--bs-warning); /* Bootstrap Yellow */
+    transition: width 0.3s ease-in-out;
+}
+
+
+.my-hover:hover::after {
+ width: 100%;
+}
+
+
+.my-hover1:hover {
+
+    color: rgb(168, 168, 168);
+}
+.my-hover2:hover {
+
+    color: skyblue;
+}
+
+/* ..............................part-2............................................................ */
+
+.part02{
+
+    padding-top: 70px;
+}
+
+.part02,h1 {
+
+    font-size: 200%;
+}
+.part02p{
+
+    font-size: 60%;
+    color: black;
+}
+
+
+.btn-orange,
+.btn-black {
+  padding: 8px 25px;     /* NORMAL SIZE */
+  font-size: 16px;       /* Normal text */
+  font-weight: 600;
+  border: none;
+  letter-spacing: 1px;
+}
+.btn-orange {
+  background-color: #ff6235;
+  color: #fff;
+}
+.btn-black {
+  background-color: #000;
+  color: #fff;
+}
+
+.btn-black:hover{
+
+    background: whitesmoke;   /* Orange */
+  border: 3px solid black;
+  color: black;   
+}
+
+.btn-orange:hover{
+
+    background-color: #fff;
+    border: 3px solid #ff6235;
+    color: #000;
+}
+
+
+/* .........................................part 03............................... */
+
+.part03 {
+
+    padding-top: 40px;
+}
+
+
+.part3h5 {
+
+    color: #fc6438;
+}
+
+.card01{
+
+    padding-top: 40px;
+}
+   
+
+
+/*---------------------------------- PART 4---------------------------------------------------- */
+/* CARD-1 */
+.btn-black1 {
+  background-color: #000;
+  color: #fff;
+}
+
+
+.btn-black1:hover{
+
+    background: #fdb806;   /* Orange */
+  border: 3px solid black;
+  color: white;   
+}
+
+
+
+.btn-black1 {
+  padding: 8px 25px;     /* NORMAL SIZE */
+  font-size: 16px;       /* Normal text */
+  font-weight: 600;
+  border: none;
+  letter-spacing: 1px;
+}
+
+/* CARD-2 */
+
+.btn-black4 {
+  background-color: #000;
+  color: #fff;
+}
+
+
+.btn-black4:hover{
+
+    background: rgb(125,81,118);   /* Orange */
+  border: 3px solid black;
+  color: white;   
+}
+
+
+
+.btn-black4 {
+  padding: 8px 25px;     /* NORMAL SIZE */
+  font-size: 16px;       /* Normal text */
+  font-weight: 600;
+  border: none;
+  letter-spacing: 1px;
+}
+
+
+
+/* CARD-3 */
+
+.btn-black3 {
+  background-color: #000;
+  color: #fff;
+}
+
+
+.btn-black3:hover{
+
+    background: #fa9378;   /* Orange */
+  border: 3px solid black;
+  color: whitesmoke;   
+}
+
+
+
+.btn-black3 {
+  padding: 8px 25px;     /* NORMAL SIZE */
+  font-size: 16px;       /* Normal text */
+  font-weight: 600;
+  border: none;
+  letter-spacing: 1px;
+}
+
+
+
+
+
+/* <!-- Fresh Fruits card 1 -->
+
+ */
+
+.hover-text span {
+  font-size: inherit;
+  font-weight: inherit;
+  color: black;
+  transition: 0.3s;
+  cursor: default;
+}
+
+.hover-text:hover span {
+  color: black; 
+}
+
+.hover-text span:hover {
+  color: #fdaf03; 
+}
+
+
+/* <!-- Fresh Fruits card 2 --> */
+
+.hover-text1 span {
+  font-size: inherit;
+  font-weight: inherit;
+  color: black;
+  transition: 0.3s;
+  cursor: default;
+}
+
+.hover-text1:hover span {
+  color: black; 
+}
+
+.hover-text1 span:hover {
+  color: rgb(125,81,118); 
+}
+
+
+
+/* <!-- Fresh Fruits card 3  --> */
+
+.hover-text2 span {
+  font-size: inherit;
+  font-weight: inherit;
+  color: black;
+  transition: 0.3s;
+  cursor: default;
+}
+
+.hover-text2:hover span {
+  color: black; 
+}
+
+.hover-text2 span:hover {
+  color:  #fa9378;
+}
+
+.ff3{ 
+
+  margin-top: 110px;
+
+}
+
+
+/* /*.............................  part-5*.................................................../ */
+
+.part5 {
+
+  font-size: 120px;
+  padding-top: 25px;
+}
+
+
+
+/* ------------------------------------------part-7----------------------------------------------- */
+
+.part7{
+
+   background-color: #ff6235
+} 
+
+
+/* --------------------------------------------part-8-------------------------------------------------- */
+
+.part08h1 {
+
+ font-family: "Times New Roman", Times, serif;
+
+}
+.part08 {
+
+  filter: grayscale(100%);
+  transition: .5s ease-in-out;
+}
+
+.part08:hover {
+     filter: grayscale(0%);
+
+}
+
+/* part - 9 */
+
+
+ .newsletter {
+        background: #ff6235;     /* Green */
+        padding: 40px 0;
+    }
+    .newsletter input {
+        height: 50px;
+        border-radius: 0;
+    }
+    .newsletter button {
+        height: 50px;
+        border-radius: 0; }
+
+.part9img:hover {
+
+  color: aqua;
+}
+
+
+/*  */
+
+ footer {
+        background: #111;
+        color: #ccc;
+        padding: 60px 0 20px;
+    }
+    footer h5 {
+        color: #fff;
+        margin-bottom: 20px;
+        font-weight: 600;
+    }
+    footer ul {
+        list-style: none;
+        padding-left: 0;
+    }
+    footer ul li {
+        margin-bottom: 8px;
+    }
+    footer ul li a {
+        color: #ccc;
+        text-decoration: none;
+    }
+    footer ul li a:hover {
+        color:#fc6438;
+    }
+    .footer-bottom {
+        border-top: 1px solid #333;
+        margin-top: 30px;
+        padding-top: 20px;
+    }
